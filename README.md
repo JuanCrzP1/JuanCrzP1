@@ -18,7 +18,7 @@ Plataforma para vender por WhatsApp: el negocio arma sus flujos sin programar, o
 
 `TypeScript` `React` `Node.js` `PostgreSQL (Neon)` `Vercel` `API oficial de WhatsApp`
 
-### Auream AI · [app.auream-ai.com](https://app.auream-ai.com)
+### Auream AI · [auream-ai.com](https://auream-ai.com)
 
 Un vendedor con IA que atiende el WhatsApp del negocio con su información real, ofrece el catálogo sin inventar precios y lleva al cliente hasta la compra. Cuando un cliente reporta un pago, avisa al equipo para que lo confirme.
 
